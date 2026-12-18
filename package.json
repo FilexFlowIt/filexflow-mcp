@@ -1,0 +1,36 @@
+{
+  "name": "filexflow-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for FilexFlow: convert, compress and extract data from PDF, Word, Excel, PowerPoint and image files from Claude, Cursor, VS Code and other AI agents. 12 conversions free without an account.",
+  "mcpName": "com.filexflow/filexflow",
+  "type": "module",
+  "bin": {
+    "filexflow-mcp": "index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "pdf",
+    "pdf-to-word",
+    "compress-pdf",
+    "ocr",
+    "file-conversion",
+    "excel",
+    "bank-statement",
+    "ai-detector",
+    "filexflow"
+  ],
+  "homepage": "https://filexflow.com/developers/#mcp",
+  "author": "FilexFlow (https://filexflow.com)",
+  "license": "MIT"
+}
