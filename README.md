@@ -1,5 +1,5 @@
 # FilexFlow MCP server
-[![filexflow-mcp MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/FilexFlowIt/filexflow-mcp/badges/card.svg)](https://glama.ai/mcp/servers/FilexFlowIt/filexflow-mcp)
+[![filexflow-mcp MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/FilexFlowIt/filexflow-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FilexFlowIt/filexflow-mcp)
 
 Convert, compress and extract data from **PDF, Word, Excel, PowerPoint and image files** from Claude, Cursor, VS Code, Windsurf, Cline and any other [MCP](https://modelcontextprotocol.io) client.
 
