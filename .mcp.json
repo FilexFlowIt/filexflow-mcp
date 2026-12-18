@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filexflow": {
+      "type": "http",
+      "url": "https://filexflow.com/mcp/"
+    }
+  }
+}
