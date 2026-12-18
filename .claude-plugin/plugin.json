@@ -1,0 +1,10 @@
+{
+  "name": "filexflow",
+  "version": "1.0.1",
+  "description": "Convert, compress and OCR PDF, Word, Excel, PowerPoint and images; extract bank statements, invoices and contacts to Excel. 12 conversions free with no account.",
+  "author": { "name": "FilexFlow", "url": "https://filexflow.com" },
+  "homepage": "https://filexflow.com/developers/#mcp",
+  "repository": "https://github.com/FilexFlowIt/filexflow-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "pdf", "ocr", "file-conversion", "excel"]
+}
