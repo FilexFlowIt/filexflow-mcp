@@ -1,0 +1,10 @@
+{
+  "name": "filexflow",
+  "version": "1.0.1",
+  "description": "Convert, compress and OCR PDF, Word, Excel, PowerPoint and images; extract bank statements, invoices and contacts to Excel. 12 conversions free with no account.",
+  "mcpServers": {
+    "filexflow": {
+      "httpUrl": "https://filexflow.com/mcp/"
+    }
+  }
+}
