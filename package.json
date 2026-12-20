@@ -1,7 +1,7 @@
 {
   "name": "filexflow-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for FilexFlow: convert, compress and extract data from PDF, Word, Excel, PowerPoint and image files from Claude, Cursor, VS Code and other AI agents. 12 conversions free without an account.",
+  "version": "1.1.1",
+  "description": "File, image and video jobs for AI agents: OCR, bank statements and invoices to Excel, character and project memory, short videos, visa photos. Pay per use, no account; 12 conversions free.",
   "mcpName": "com.filexflow/filexflow",
   "type": "module",
   "bin": {
@@ -20,17 +20,29 @@
     "mcp",
     "model-context-protocol",
     "mcp-server",
+    "ai-agents",
     "pdf",
-    "pdf-to-word",
-    "compress-pdf",
     "ocr",
-    "file-conversion",
-    "excel",
     "bank-statement",
-    "ai-detector",
+    "invoice",
+    "excel",
+    "character-consistency",
+    "agent-memory",
+    "video",
+    "subtitles",
+    "visa-photo",
+    "compress-pdf",
+    "pay-per-use",
     "filexflow"
   ],
   "homepage": "https://filexflow.com/developers/#mcp",
   "author": "FilexFlow (https://filexflow.com)",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FilexFlowIt/filexflow-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FilexFlowIt/filexflow-mcp/issues"
+  }
 }

@@ -1,6 +1,6 @@
 # Installing the FilexFlow MCP server
 
-FilexFlow converts, compresses and OCRs files (PDF, Word, Excel, PowerPoint, images) and extracts bank statements, invoices and contacts to Excel.
+FilexFlow gives AI agents 32 tools for files, images and video: OCR of scanned documents, bank statements and invoices to Excel, document checks, character and project memory, short videos and subtitles, visa photos and file conversions.
 
 ## Option A: local server (recommended for Cline)
 
@@ -11,17 +11,15 @@ Add this to the MCP settings file:
   "mcpServers": {
     "filexflow": {
       "command": "npx",
-      "args": ["-y", "filexflow-mcp"],
-      "env": {
-        "FILEXFLOW_API_KEY": ""
-      }
+      "args": ["-y", "filexflow-mcp"]
     }
   }
 }
 ```
 
-- Node.js 18 or newer is required. The package has no dependencies.
-- `FILEXFLOW_API_KEY` is optional. Leave it empty to use the 12 free conversions (daily limit per user). For paid conversions, create a key at https://filexflow.com/developers/#api-keys and paste it there.
+- Node.js 18 or newer is required. The package has no dependencies and needs no key.
+- Paid tools have free uses. After that the answer brings a one-click pay link for the user (from US$1). The payment creates an agent pass (`fxp_` key) that the server saves in `~/.config/filexflow/agent-pass.json` and uses automatically.
+- Optional: `"env": { "FILEXFLOW_API_KEY": "fxp_... or fxk_..." }`.
 
 ## Option B: remote server (no install)
 
@@ -39,4 +37,4 @@ The trailing slash in the URL is required.
 
 ## Check that it works
 
-Call the `list_conversions` tool. It should return the list of available conversions without needing a key.
+Call the `get_account` tool. It should answer with the free uses left, without needing a key.
