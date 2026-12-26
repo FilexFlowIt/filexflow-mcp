@@ -1,6 +1,6 @@
 # Installing the FilexFlow MCP server
 
-FilexFlow gives AI agents 32 tools for files, images and video: OCR of scanned documents, bank statements and invoices to Excel, document checks, character and project memory, short videos and subtitles, visa photos and file conversions.
+FilexFlow gives AI agents 34 tools for files, images and video: OCR of scanned documents, bank statements and invoices to Excel, document checks, character and project memory, short videos and subtitles, visa photos and file conversions.
 
 ## Option A: local server (recommended for Cline)
 
@@ -18,7 +18,7 @@ Add this to the MCP settings file:
 ```
 
 - Node.js 18 or newer is required. The package has no dependencies and needs no key.
-- Paid tools have free uses. After that the answer brings a one-click pay link for the user (from US$1). The payment creates an agent pass (`fxp_` key) that the server saves in `~/.config/filexflow/agent-pass.json` and uses automatically.
+- Paid tools have free uses. After that the answer brings a link to buy a FilexFlow credit pack once (200 credits for US$12, 500 for US$20, 1,500 for US$40; valid 365 days, no subscription). The payment creates an agent pass (`fxp_` key) that the server saves in `~/.config/filexflow/agent-pass.json` and uses automatically.
 - Optional: `"env": { "FILEXFLOW_API_KEY": "fxp_... or fxk_..." }`.
 
 ## Option B: remote server (no install)

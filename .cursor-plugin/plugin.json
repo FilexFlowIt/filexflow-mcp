@@ -1,0 +1,11 @@
+{
+  "name": "filexflow",
+  "version": "1.1.1",
+  "description": "OCR scanned documents, turn bank statements and invoices into Excel, compress PDFs to an exact size, and convert files.",
+  "author": { "name": "FilexFlow" },
+  "homepage": "https://filexflow.com/developers/#mcp",
+  "repository": "https://github.com/FilexFlowIt/filexflow-mcp",
+  "license": "MIT",
+  "keywords": ["pdf", "ocr", "excel", "documents", "file-conversion"],
+  "logo": "assets/logo.png"
+}
